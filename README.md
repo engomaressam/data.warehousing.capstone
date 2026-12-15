@@ -41,3 +41,7 @@ Each module's own `README.md` lists the exact steps and the screenshots it produ
 ## Author
 
 Omar Essam El Sherbiny: [website](https://omaressam.web.app) · [LinkedIn](https://www.linkedin.com/in/omar-essam-el-sherbiny-b602279b/)
+
+## License
+
+MIT. See `LICENSE`. The datasets in this repository come from the course or from public sources and keep their own terms.
